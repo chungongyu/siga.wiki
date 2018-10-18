@@ -1,5 +1,3 @@
-## SIGA Design
-
 ### Overview
 
 SGA implements a set of assembly algorithms based on the [FM-index](http://people.unipmn.it/manzini/papers/focs00.html). As the FM-index is a compressed data structure, the algorithms are very memory efficient.
