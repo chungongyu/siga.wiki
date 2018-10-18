@@ -1,5 +1,5 @@
 ## Overview
-SIGA is a _de_ novo assembler designed to assemble large genomes from high coverage short read data. It is designed as a [modular set of programs](https://github.com/chungongyu/siga/wiki/SIGA-subprograms), which are used to form an assembly pipeline. A description of the SIGA design is found [here](https://github.com/chungongyu/siga/wiki/SIGAesign). 
+SIGA is a _de_ novo assembler designed to assemble large genomes from high coverage short read data. It is designed as a [modular set of programs](https://github.com/chungongyu/siga/wiki/SIGA-subprograms), which are used to form an assembly pipeline. A description of the SIGA design is found [here](https://github.com/chungongyu/siga/wiki/SIGA-design). 
 
 ## Data exploration and quality control
 
