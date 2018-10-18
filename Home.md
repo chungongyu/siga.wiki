@@ -15,4 +15,4 @@ It is highly recommended that you read the [SIGA FAQ page](https://github.com/ch
 
 ## Further help
 
-There is a mailing list for sga on [google groups](http://groups.google.com/group/siga-users). 
+There is a mailing list for siga on [google groups](http://groups.google.com/group/siga-users). 
